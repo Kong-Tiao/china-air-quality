@@ -1,0 +1,44 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# 虚拟环境
+venv/
+env/
+.venv/
+myenv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 数据文件（如果太大，不上传）
+# 如果数据文件小于 100MB，可以注释掉下面这行，上传数据
+# *.csv
+# *.json
+
+# Streamlit 缓存
+.streamlit/
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 日志文件
+*.log
+
+# 临时文件
+temp/
+tmp/
+*.tmp
